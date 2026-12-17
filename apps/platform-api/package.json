@@ -13,7 +13,8 @@
     "@platform/engine": "0.1.0",
     "bcrypt": "^6.0.0",
     "cookie-parser": "^1.4.7",
-    "express": "^5.0.1"
+    "express": "^5.0.1",
+    "pg": "^8.23.1"
   },
   "devDependencies": {
     "@types/bcrypt": "^6.0.0",
