@@ -31,3 +31,10 @@ Collect the client's actual branding, service descriptions/prices/durations, hou
 
 ## Operations
 The staging service uses a separate data directory. Stop the service before copying SQLite and its WAL files, or use SQLite's online backup API. Preserve backups privately. Roll back code to the prior reviewed release without deleting data. Remove only the dedicated staging proxy and service when decommissioning.
+
+## Starlight staging deployment
+The dedicated service runs as the scoped dev user on loopback port 5567. Tailscale Serve publishes it on tailnet-only HTTPS port 9443. The unit in deploy/ records the current staging configuration; adjust WorkingDirectory for any new release. The staging data directory is /var/lib/launchworks-clinical-staging, owned by dev with mode 0700.
+
+Open /admin/ over the tailnet HTTPS URL. In an authorized private Starlight terminal, read /var/lib/launchworks-clinical-staging/setup-token as dev to complete owner setup. Do not paste the token into chat or logs. Setup consumes the token.
+
+Rollback: stop and disable launchworks-clinical-staging, then remove only the 9443 Serve mapping with `tailscale serve --https=9443 off`. Preserve the data directory and backups. The other Serve mappings remain untouched.
