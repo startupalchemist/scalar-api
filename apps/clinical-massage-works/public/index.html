@@ -1,0 +1,14 @@
+<!doctype html>
+<html lang="en"><head><meta charset="utf-8"><meta name="viewport" content="width=device-width,initial-scale=1"><title>Clinical Massage Works</title><link rel="icon" href="/favicon.svg" type="image/svg+xml"><link rel="stylesheet" href="/site.css"><script type="module" src="/app.js"></script></head>
+<body>
+<div class="stage">STAGING WORKSPACE · Sample data only</div>
+<header><a class="wordmark" href="/">Clinical <span>Massage Works</span></a><nav><a href="#services">Services</a><a href="#booking">Appointments</a><a href="#journal">Journal</a><a class="pill" href="#contact">Contact</a></nav></header>
+<main>
+<section class="hero"><div class="hero-copy"><div class="eyebrow">CLINICAL MASSAGE WORKS</div><h1 id="tagline">Personalized massage services</h1><p id="description">Explore services and request an appointment.</p><a class="button" href="#booking">Request an appointment ↗</a></div><div class="botanical" aria-hidden="true"></div></section>
+<section id="services" class="section"><div class="eyebrow">THE SERVICE MENU</div><h2>Explore our services</h2><div id="service-list" class="grid"></div></section>
+<section id="booking" class="section tint"><div class="eyebrow">APPOINTMENTS</div><h2>Request a time</h2><p>Choose a service and an available time. Your request is confirmed by the practice.</p>
+<form id="booking-form" class="form-grid"><label>Service<select name="service" required><option value="">Select a service</option></select></label><label>Date<input type="date" name="date" required></label><label>Available time<select name="slot" required><option value="">Choose a date and service</option></select></label><label>Your name<input name="name" autocomplete="name" required maxlength="100"></label><label>Email<input type="email" name="email" autocomplete="email" required></label><div id="consent" class="wide" hidden></div><button class="button" type="submit">Send request ↗</button><p class="message" role="status"></p></form></section>
+<section id="journal" class="section"><div class="eyebrow">THE JOURNAL</div><h2>From the practice</h2><div id="posts" class="grid"></div></section>
+<section id="contact" class="section tint"><div class="eyebrow">GET IN TOUCH</div><h2>Send an inquiry</h2><p id="location"></p><form id="inquiry-form" class="form-grid"><label>Your name<input name="name" autocomplete="name" required maxlength="100"></label><label>Email<input name="email" type="email" autocomplete="email" required></label><label>Phone (optional)<input name="phone" type="tel" autocomplete="tel" maxlength="40"></label><button class="button">Send inquiry ↗</button><p class="message" role="status"></p></form><p class="note">Please do not include medical information.</p></section>
+</main><footer><span>Clinical Massage Works · LaunchWorks staging</span><a href="/admin/">Staff workspace</a></footer>
+</body></html>
