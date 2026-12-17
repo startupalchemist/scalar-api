@@ -4,6 +4,7 @@ export const clientKeys = [
   "reign-services",
   "creations-by-oracle",
   "tachyonbuilt",
+  "clinical-massage-works",
 ] as const;
 
 export type ClientKey = (typeof clientKeys)[number];
@@ -39,6 +40,7 @@ export const businessVerticals = [
   "pdr",
   "contractor",
   "artist-commerce",
+  "wellness",
 ] as const;
 export type BusinessVertical = (typeof businessVerticals)[number];
 
